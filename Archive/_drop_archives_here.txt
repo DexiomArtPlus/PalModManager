@@ -1,0 +1,2 @@
+Drop your mod archives (.zip .rar .7z) or loose .pak files in this folder,
+then press "Scan Inbox" in PalModManager.

@@ -1,0 +1,22 @@
+{
+  "version": "2.0",
+  "updated": "2026-08-01T13:09:07",
+  "mods": [],
+  "profiles": {
+    "Default": {
+      "UE4SS-Palworld-1785493889": "enabled",
+      "Ultra Graphics-1785496646": "enabled"
+    },
+    "Dex": {
+      "UE4SS-Palworld-1785493889": "disabled",
+      "Ultra Graphics-1785496646": "disabled"
+    }
+  },
+  "active_profile": "Default",
+  "workshop_links": {
+    "3761671501": [
+      "Pal/Binaries/Win64/ue4ss/Mods/AutomaticallySkipModCaution/Scripts/main.lua",
+      "Pal/Binaries/Win64/ue4ss/Mods/AutomaticallySkipModCaution/enabled.txt"
+    ]
+  }
+}
